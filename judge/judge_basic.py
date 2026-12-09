@@ -128,7 +128,7 @@ class test_close(TestBase):
 
 
 
-class dup2_test(TestBase):
+class test_dup2(TestBase):
     def __init__(self):
         super().__init__("dup2", 2)
 
@@ -587,6 +587,6 @@ if __name__ == '__main__':
                 # test_name = line.replace("=", '').replace(" ", "").replace("START", "")
                 continue
             # 测试样例中间
-            data.append(line)
+            data.append(line.rstrip("\r\n"))
     test_results = [x.get_result() for x in runner.values()]
     print(json.dumps(test_results))
